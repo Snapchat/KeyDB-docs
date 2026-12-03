@@ -1674,11 +1674,7 @@ server-threads 2
 # bringing up replicas can result in data loss (the first master will win).
 # active-replica yes
 
-# Enable Enterprise?  KeyDB Enterprise provides support for Enterprise only features
-#   note: you may omit the license key to demo Enterprise features for a limited time
-# enable-enterprise [License Key]
-
-# Enable FLASH support? (Enterprise Only)
+# Enable FLASH support (Experimental Feature)
 # storage-provider flash /path/to/flash/db
 
 ```
