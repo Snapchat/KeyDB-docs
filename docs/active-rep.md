@@ -22,9 +22,9 @@ The following steps assume two servers, A and B.
 
 1. Both servers must have "active-replica yes" in their respective configuration files
 2. On server B execute the command "replicaof [A address] [A port]"
-    Server B will drop its database and load server A's dataset
+    Server B will keep its existing data and merge server A's dataset into it (the sync does not flush the database when active-replica is enabled)
 3. On server A execute the command "replicaof [B address] [B port]"
-    Server A will drop its database and load server B's dataset (including the data it just transferred in the prior step)
+    Server A will keep its existing data and merge server B's dataset into it (including the data it just transferred in the prior step)
 4. Both servers will now propagate writes to each other.  You can test this by writing to a key on Server A and ensuring it is visible on B and vice versa.
 
 See our demo on YouTube:
