@@ -8,6 +8,8 @@ This page contains the dockerfiles used to generate different images and tags us
 
 If you find some major improvements you think are beneficial we are open to feedback. 
 
+The Dockerfiles below are copies. The maintained, up to date versions are in the source repository under [`pkg/docker`](https://github.com/Snapchat/KeyDB/tree/main/pkg/docker) (`Dockerfile` and `Dockerfile_Alpine`); check there first if they differ from what is shown here.
+
 The images are all built from the official release branch. The tag will be versioned at the end, ie. `v5.0.3`. You will also see the version number when you launch the server.
 
 There is an image generated every morning at 4am Eastern time for the unstable branch for those who like to keep up with the development of this project.
